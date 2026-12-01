@@ -1209,13 +1209,31 @@
           "2278D",
           "AC",
           "2026-11-20T07:14:21.000Z"
+        ],
+        [
+          "400493226",
+          "2292A",
+          "AC",
+          "2026-12-01T08:29:48.000Z"
+        ],
+        [
+          "400494838",
+          "2292B",
+          "AC",
+          "2026-12-01T08:44:51.000Z"
+        ],
+        [
+          "400500731",
+          "2292C",
+          "AC",
+          "2026-12-01T09:55:59.000Z"
         ]
       ],
       "complete": true,
       "pending": false,
       "page": 1,
-      "cursor": "2026-11-20T07:14:21.000Z",
-      "lastSuccessAt": "2026-11-30T08:46:37.223Z",
+      "cursor": "2026-12-01T09:55:59.000Z",
+      "lastSuccessAt": "2026-12-01T16:19:55.654Z",
       "status": "ok",
       "notes": []
     },
@@ -1851,7 +1869,7 @@
       "pending": false,
       "page": 1,
       "cursor": "2026-11-25T14:13:05.000Z",
-      "lastSuccessAt": "2026-11-30T08:46:37.223Z",
+      "lastSuccessAt": "2026-12-01T16:19:55.654Z",
       "status": "ok",
       "notes": []
     },
@@ -3987,7 +4005,7 @@
       "pending": false,
       "page": 1,
       "cursor": "2026-11-25T12:25:07.000Z",
-      "lastSuccessAt": "2026-11-30T08:46:37.223Z",
+      "lastSuccessAt": "2026-12-01T16:19:55.654Z",
       "status": "ok",
       "notes": []
     },
@@ -3998,7 +4016,7 @@
       "pending": false,
       "page": 1,
       "cursor": null,
-      "lastSuccessAt": "2026-11-30T08:46:37.223Z",
+      "lastSuccessAt": "2026-12-01T16:19:55.654Z",
       "status": "ok",
       "notes": [],
       "snapshotCount": 261,

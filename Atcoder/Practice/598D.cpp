@@ -12,10 +12,9 @@ const int N = 1e3 + 5;
 int dx[4] = {0, 0, 1, -1};
 int dy[4] = {1, -1, 0, 0};
 
-bool vis[N][N];
 int comp[N][N];
 
-vector<int> value;
+vector<int> value(10000005);
 
 int h, w, k, cnt;
 string s[N];
@@ -25,7 +24,6 @@ void bfs(int y, int x)
   queue<pair<int, int>> q;
 
   q.push({y, x});
-  vis[y][x] = true;
   comp[y][x] = cnt;
 
   while (!q.empty())
@@ -47,9 +45,9 @@ void bfs(int y, int x)
         {
           value[cnt]++;
         }
-        else if (!vis[ny][nx])
+        else if (comp[ny][nx] == 0)
         {
-          vis[ny][nx] = true;
+          comp[ny][nx] = true;
           comp[ny][nx] = cnt;
           q.push({ny, nx});
         }
@@ -65,15 +63,13 @@ void solve()
   for (int i = 1; i <= h; i++)
     cin >> s[i];
 
-  value.assign(h * w + 1, 0);
-
   cnt = 0;
 
   for (int i = 1; i <= h; i++)
   {
     for (int j = 0; j < w; j++)
     {
-      if (s[i][j] == '.' && !vis[i][j])
+      if (s[i][j] == '.' && comp[i][j] == 0)
       {
         cnt++;
         bfs(i, j);

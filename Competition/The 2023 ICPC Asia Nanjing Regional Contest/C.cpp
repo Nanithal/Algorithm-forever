@@ -1,72 +1,61 @@
 #include <bits/stdc++.h>
-
-#define endl '\n'
 using namespace std;
+#define int long long
+#define pii pair<int, int>
+#define fi first
+#define se second
 
-using ll = long long;
-using ull = unsigned long long;
+int p, m;
 
-const int N = 2e5 + 1;
-const int INF = 0x3f3f3f3f;
-const ll INFF = 0x3f3f3f3f3f3f3f3f;
+bool check_odd(int x)
+{
+  __int128 xx = x * 2 - 1, pp = p;
+  __int128 res;
+  res = ((xx * pp + 1) ^ (pp - 1));
+  return res <= m;
+}
+
+bool check_even(int x)
+{
+  __int128 xx = (x - 1) * 2, pp = p;
+  __int128 res;
+  res = ((xx * pp + 1) ^ (pp - 1));
+  return res <= m;
+}
 
 void solve()
 {
-  int n, m, k;
-  cin >> n >> m >> k;
-  bool ok = true;
-  int a = 0, b = 0, c = 0, d = 0;
-  for (int i = 1; i <= k; i++)
+  cin >> p >> m;
+  int ans = 0;
+  int l = 1, r = 2 * m;
+  while (l < r)
   {
-    int x, y, h;
-    cin >> x >> y >> h;
-    if (x == 1 && y == 1)
-      a++;
-    else if (x == 1 && y == m)
-      b++;
-    else if (x == n && y == 1)
-      c++;
-    else if (x == n && y == m)
-      d++;
+    int mid = (l + r + 1) >> 1;
+    if (check_odd(mid))
+      l = mid;
     else
-      ok = false;
+      r = mid - 1;
   }
-  if (!ok)
+  if (check_odd(l))
+    ans += l;
+  l = 1, r = 2 * m;
+  while (l < r)
   {
-    cout << -1 << endl;
-    return;
+    int mid = (l + r + 1) >> 1;
+    if (check_even(mid))
+      l = mid;
+    else
+      r = mid - 1;
   }
-  if (n == 1 && m == 1)
-  {
-    cout << 0 << endl;
-    return;
-  }
-  else if (n == 1)
-  {
-    cout << abs(a - b) << endl;
-    return;
-  }
-  else if (m == 1)
-  {
-    cout << abs(a - c) << endl;
-    return;
-  }
-  else
-  {
-    cout << abs(a - d) + abs(b - c) << endl;
-    return;
-  }
+  if (check_even(l))
+    ans += l;
+  cout << ans << endl;
 }
 
-int main()
+signed main()
 {
-  ios::sync_with_stdio(0);
-  cin.tie(0);
   int t = 1;
   cin >> t;
   while (t--)
-  {
     solve();
-  }
-  return 0;
 }

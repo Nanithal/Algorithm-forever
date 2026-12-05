@@ -1,45 +1,65 @@
 #include <bits/stdc++.h>
-#define endl '\n'
 using namespace std;
-using ll = long long;
-using ull = unsigned long long;
-const int N = 2e5 + 1;
-const int INF = 0x3f3f3f3f;
-void solve() {
-  bool is_fr[N];
-  int n, k, m;
-  ll ans = 0;
-  cin >> n >> k >> m;
-  vector<vector<int>> offer(n + 1);
-  vector<vector<int>> accept(n + 1);
-  for (int i = 1; i <= n; i++) {
-    int a;
-    cin >> a;
-    is_fr[a] = true;
+#define pii pair<int, int>
+#define int long long
+#define fi first
+#define se second
+int n, m, k;
+
+void solve()
+{
+  cin >> n >> m >> k;
+  vector<int> cnt(k + 5), vis(k + 5);
+  for (int i = 1; i <= n; i++)
+  {
+    int x;
+    cin >> x;
+    vis[x] = 1;
   }
-  for (int i = 1; i <= m; i++) {
-    int a, b;
-    cin >> a >> b;
-    if (is_fr[a] && is_fr[b]) {
-      ans++;
+  map<pii, int> mp;
+  vector<pii> p;
+  int ans = 0;
+  for (int i = 1; i <= m; i++)
+  {
+    int x, y;
+    cin >> x >> y;
+    if (x > y)
+      swap(x, y);
+    if (x == y)
+    {
+      if (!vis[x])
+        cnt[x]++;
+      else
+        ans++;
       continue;
     }
-    offer[a].push_back(b);
-    accept[b].push_back(a);
-  }
-  ll maxn1 = 0, maxn2 = 0;
-  for (int i = 1; i <= k; i++) {
-    if (!is_fr[i]) {
+    if (vis[x] && vis[y])
+      ans++;
+    else if (vis[x] && !vis[y])
+      cnt[y]++;
+    else if (!vis[x] && vis[y])
+      cnt[x]++;
+    else if (!vis[x] && !vis[y])
+    {
+      p.push_back({x, y});
+      mp[{x, y}]++;
     }
   }
-}
-int main() {
-  ios::sync_with_stdio(0);
-  cin.tie(0);
-  int t = 1;
-  cin >> t;
-  while (t--) {
-    solve();
+  int add = 0;
+  for (auto &t : p)
+  {
+    add = max(add, cnt[t.fi] + cnt[t.se] + mp[t]);
   }
-  return 0;
+  sort(cnt.begin() + 1, cnt.begin() + k + 1, greater<int>());
+  add = max(add, cnt[1] + cnt[2]);
+  ans += add;
+  cout << ans << endl;
+}
+
+signed main()
+{
+  int t;
+  cin >> t;
+  while (t--)
+    solve();
 }

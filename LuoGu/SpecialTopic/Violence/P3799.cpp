@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P3799
+
 #include <iostream>
 using namespace std;
 int hashh[15010];

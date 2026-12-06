@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P2024
+
 #include <iostream>
 using namespace std;
 const int N = 5e4 + 10;

@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1182
+
 #include <iostream>
 using namespace std;
 const int N = 100001;

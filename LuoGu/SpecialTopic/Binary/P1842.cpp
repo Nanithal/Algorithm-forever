@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1842
+
 #include <iostream>
 #include <algorithm>
 using namespace std;

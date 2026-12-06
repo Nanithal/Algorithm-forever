@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1002
+
 #include <iostream>
 using namespace std;
 long long location[30][30];

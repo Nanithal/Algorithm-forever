@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1255
+
 #include <iostream>
 using namespace std;
 string a[5010];

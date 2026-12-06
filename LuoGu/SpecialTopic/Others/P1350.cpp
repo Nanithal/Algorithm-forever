@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1350
+
 #include <iostream>
 #include <algorithm>
 const int mod_num = 1e5 + 3;

@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1996
+
 #include<bits/stdc++.h>
 using namespace std;
 class line{

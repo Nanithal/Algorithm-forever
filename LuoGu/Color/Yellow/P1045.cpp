@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1045
+
 #include <bits/stdc++.h>
 int n, a[1010], res[1010], cnt;
 void multiply1()

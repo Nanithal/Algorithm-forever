@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1873
+
 // 这种方法可以继续优化，根本不需sort，在输入的过程中找到最大高度，再直接便利即可
 //  #include <iostream>
 //  #include <algorithm>

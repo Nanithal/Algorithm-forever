@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1923
+
 #include<iostream>
 using namespace std;
 void partition(int *a,int k,int start,int end)

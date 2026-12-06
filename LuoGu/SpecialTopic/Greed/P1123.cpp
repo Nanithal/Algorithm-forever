@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1123
+
 #include <iostream>
 #include <algorithm>
 #include <iomanip>

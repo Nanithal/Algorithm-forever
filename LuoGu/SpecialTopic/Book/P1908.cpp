@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1908
+
 #include <iostream>
 const int N = 5e5 + 10;
 long long ans = 0, n;

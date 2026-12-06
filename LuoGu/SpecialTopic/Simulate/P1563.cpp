@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1563
+
 #include<iostream>
 using namespace std;
 class toy{

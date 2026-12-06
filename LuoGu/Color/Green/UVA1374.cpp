@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/UVA1374
+
 #include <iostream>
 #define endl '\n'
 using namespace std;

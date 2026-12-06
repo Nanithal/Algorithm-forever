@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P3743
+
 #include <iostream>
 using namespace std;
 const int maxn = 100010;

@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P2670
+
 #include <stdio.h>
 char input[101][101], output[101][101];
 int main()

@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1328
+
 #include<iostream>
 using namespace std;
 int main()

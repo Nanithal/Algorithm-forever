@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/B4543
+
 #include <iostream>
 using namespace std;
 int a, b, p, q, m;

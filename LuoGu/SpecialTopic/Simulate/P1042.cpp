@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1042
+
 #include<iostream>
 #include<string>
 #include<cstdio>

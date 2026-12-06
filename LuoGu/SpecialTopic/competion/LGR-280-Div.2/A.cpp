@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P16353
+
 #include <iostream>
 using namespace std;
 long long n, x, y;

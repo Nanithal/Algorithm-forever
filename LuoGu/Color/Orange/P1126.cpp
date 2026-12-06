@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1126
+
 #include <iostream>
 using namespace std;
 using ll = long long;

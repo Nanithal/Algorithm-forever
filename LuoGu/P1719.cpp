@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P1719
+
 #include <iostream>
 const int N = 130;
 int input[N][N];

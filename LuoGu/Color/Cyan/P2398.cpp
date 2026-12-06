@@ -1,3 +1,5 @@
+// https://www.luogu.com.cn/problem/P2398
+
 // 由欧拉函数性质即：x = 累加( oula(d) )其中d | x。即任意正整数x等于他所有的约数d的欧拉函数之和
 // 即gcd(i,j) = d | gcd(i,j)累加。又i,j的所有公约数都是最大公约数的因子。
 // 则d | gcd(i,j) 等价于d同时整除i和j

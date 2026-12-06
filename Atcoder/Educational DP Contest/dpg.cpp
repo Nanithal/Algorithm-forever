@@ -73,7 +73,7 @@ const ll INFF = 0x3f3f3f3f3f3f3f3f;
 // }
 
 // dp[u]代表以顶点u为终点的最长路径长度
-// dp[v] = max(do[v], dp[u] + 1)
+// dp[v] = max(dp[v], dp[u] + 1)
 // +拓扑排序
 vector<int> e[N];
 int indeg[N], dp[N];

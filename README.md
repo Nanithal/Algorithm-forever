@@ -9,12 +9,12 @@
 <!-- OJ-STATS:START -->
 | 平台 | 账号 | 已通过题数 | 同步状态 | 最近成功同步（北京时间） |
 | :-- | :-- | --: | :-- | :-- |
-| Codeforces | [yuxoxo](https://codeforces.com/profile/yuxoxo) | 78 | 已同步 | 2026-12-06 15:53 |
-| 牛客 | [931614431](https://ac.nowcoder.com/acm/contest/profile/931614431) | 148 | 已同步 | 2026-12-06 15:53 |
-| 洛谷 | [2056356](https://www.luogu.com.cn/user/2056356) | 263 | 已同步 | 2026-12-06 15:53 |
-| AtCoder | [Xuyo](https://atcoder.jp/users/Xuyo) | 49 | 已同步 | 2026-12-06 15:53 |
+| Codeforces | [yuxoxo](https://codeforces.com/profile/yuxoxo) | 79 | 已同步 | 2026-12-07 16:40 |
+| 牛客 | [931614431](https://ac.nowcoder.com/acm/contest/profile/931614431) | 148 | 已同步 | 2026-12-07 16:40 |
+| 洛谷 | [2056356](https://www.luogu.com.cn/user/2056356) | 264 | 已同步 | 2026-12-07 16:40 |
+| AtCoder | [Xuyo](https://atcoder.jp/users/Xuyo) | 50 | 已同步 | 2026-12-07 16:40 |
 
-已获取合计：**538**。同一平台按题目去重，跨平台分别计数。
+已获取合计：**541**。同一平台按题目去重，跨平台分别计数。
 
 数据由 [icpc-workbench](https://github.com/ZF3373/icpc-workbench) 平台适配器获取；AtCoder 使用社区镜像，可能有收录延迟。
 “≥”表示历史记录尚未拉完、来源受限或部分平台未取得数据；失败时显示上次成功缓存。

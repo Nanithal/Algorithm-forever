@@ -1257,7 +1257,7 @@
       "pending": false,
       "page": 1,
       "cursor": "2026-12-07T08:19:07.000Z",
-      "lastSuccessAt": "2026-12-08T11:03:48.017Z",
+      "lastSuccessAt": "2026-12-09T11:45:18.031Z",
       "status": "ok",
       "notes": []
     },
@@ -1989,7 +1989,7 @@
       "pending": false,
       "page": 1,
       "cursor": "2026-12-06T12:41:40.000Z",
-      "lastSuccessAt": "2026-12-08T11:03:48.017Z",
+      "lastSuccessAt": "2026-12-09T11:45:18.031Z",
       "status": "ok",
       "notes": []
     },
@@ -4125,7 +4125,7 @@
       "pending": false,
       "page": 1,
       "cursor": "2026-11-25T12:25:07.000Z",
-      "lastSuccessAt": "2026-12-08T11:03:48.017Z",
+      "lastSuccessAt": "2026-12-09T11:45:18.031Z",
       "status": "ok",
       "notes": []
     },
@@ -4136,7 +4136,7 @@
       "pending": false,
       "page": 1,
       "cursor": null,
-      "lastSuccessAt": "2026-12-08T11:03:48.017Z",
+      "lastSuccessAt": "2026-12-09T11:45:18.031Z",
       "status": "ok",
       "notes": [],
       "snapshotCount": 264,

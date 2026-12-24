@@ -9,10 +9,10 @@
 <!-- OJ-STATS:START -->
 | 平台 | 账号 | 已通过题数 | 同步状态 | 最近成功同步（北京时间） |
 | :-- | :-- | --: | :-- | :-- |
-| Codeforces | [yuxoxo](https://codeforces.com/profile/yuxoxo) | 89 | 已同步 | 2026-12-23 14:19 |
-| 牛客 | [931614431](https://ac.nowcoder.com/acm/contest/profile/931614431) | 148 | 已同步 | 2026-12-23 14:19 |
-| 洛谷 | [2056356](https://www.luogu.com.cn/user/2056356) | 264 | 已同步 | 2026-12-23 14:19 |
-| AtCoder | [Xuyo](https://atcoder.jp/users/Xuyo) | 50 | 已同步 | 2026-12-23 14:19 |
+| Codeforces | [yuxoxo](https://codeforces.com/profile/yuxoxo) | 89 | 已同步 | 2026-12-24 14:28 |
+| 牛客 | [931614431](https://ac.nowcoder.com/acm/contest/profile/931614431) | 148 | 已同步 | 2026-12-24 14:28 |
+| 洛谷 | [2056356](https://www.luogu.com.cn/user/2056356) | 264 | 已同步 | 2026-12-24 14:28 |
+| AtCoder | [Xuyo](https://atcoder.jp/users/Xuyo) | 50 | 已同步 | 2026-12-24 14:28 |
 
 已获取合计：**551**。同一平台按题目去重，跨平台分别计数。
 
